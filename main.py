@@ -3,7 +3,7 @@
 # dependencies = [
 #     "fastapi>=0.139.0",
 #     "pydantic>=2.13.4",
-#     "pyjwt>=2.13.0",
+#     "pyjwt[crypto]>=2.13.0",  # <-- FIX 1: Added [crypto]
 #     "uvicorn>=0.51.0",
 # ]
 # ///
